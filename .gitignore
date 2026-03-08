@@ -1,0 +1,22 @@
+# Ignore datasets
+data/
+dataset/
+datasets/
+
+# Ignore large data files
+*.csv
+*.parquet
+*.zip
+*.tar
+*.gz
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
